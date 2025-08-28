@@ -126,7 +126,7 @@ Ce projet est développé à des fins éducatives.
 3. **Erreur de permissions** : Vérifiez les permissions d'écriture pour la sauvegarde
 
 ### Support
-Pour toute question ou problème, veuillez contacter les développeurs.
+Pour toute question ou problème, veuillez contacter sur [contact us](#).
 
 ---
 
