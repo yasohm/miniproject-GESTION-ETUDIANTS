@@ -6,7 +6,7 @@ Un système de gestion d'étudiants développé en C par Yassin & Chahd.
 
 GESTION-ETUDIANTS est une application console permettant de gérer une liste d'étudiants avec leurs notes, moyennes et mentions. Le système offre une interface utilisateur intuitive pour ajouter, modifier, rechercher et afficher les informations des étudiants.
 
-## ✨ Fonctionnalités
+##  Fonctionnalités
 
 - **Gestion des étudiants** : Ajout, modification et suppression d'étudiants
 - **Gestion des notes** : Saisie et calcul automatique des moyennes
@@ -15,7 +15,7 @@ GESTION-ETUDIANTS est une application console permettant de gérer une liste d'�
 - **Persistance des données** : Sauvegarde et chargement automatique des données
 - **Interface utilisateur** : Menu interactif et convivial
 
-## 🏗️ Structure du projet
+##  Structure du projet
 
 ```
 GESTION-ETUDIANTS/
@@ -27,7 +27,7 @@ GESTION-ETUDIANTS/
 └── README.md       # Documentation du projet
 ```
 
-## 📊 Structure des données
+##  Structure des données
 
 ### Étudiant
 - **Nom** : Chaîne de caractères (30 caractères max)
@@ -42,7 +42,7 @@ GESTION-ETUDIANTS/
 - **10-11.99** : Passable
 - **0-9.99** : Insuffisant
 
-## 🚀 Installation et compilation
+##  Installation et compilation
 
 ### Prérequis
 - Compilateur GCC
@@ -68,7 +68,7 @@ make help
 gcc -Wall -Wextra -std=c99 -g main.c fonctions.c -o gestion_etudiants
 ```
 
-## 🎮 Utilisation
+##  Utilisation
 
 ### Lancement du programme
 ```bash
@@ -91,11 +91,11 @@ Le programme affiche un menu avec les options suivantes :
 ### Sauvegarde automatique
 Les données sont automatiquement sauvegardées dans le fichier `etudiants.txt` à la fermeture du programme.
 
-## 📁 Fichiers de données
+##  Fichiers de données
 
 - **etudiants.txt** : Fichier de sauvegarde des données (créé automatiquement)
 
-## 🛠️ Développement
+##  Développement
 
 ### Ajout de nouvelles fonctionnalités
 1. Déclarer la fonction dans `fonctions.h`
@@ -108,16 +108,16 @@ Les données sont automatiquement sauvegardées dans le fichier `etudiants.txt` 
 make debug
 ```
 
-## 📝 Auteurs
+##  Auteurs
 
 - **Yassin** - Développeur principal
 - **Chahd** - Développeur principal
 
-## 📄 Licence
+##  Licence
 
 Ce projet est développé à des fins éducatives.
 
-## 🔧 Dépannage
+##  Dépannage
 
 ### Problèmes courants
 
